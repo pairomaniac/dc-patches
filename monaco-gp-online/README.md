@@ -37,14 +37,24 @@ what the xdelta gives:
 The `.dcp` rebuilds the disc so its tracks have other checksums. The files on
 it are the same as with the xdelta.
 
+### The CDI
+
+`monaco-delayfix-cdi.xdelta` is for this CDI and no other:
+
+| | SHA-1 |
+| --- | --- |
+| Original | `35267e2785c9f0e768dd3451e15b3834fc5b049d` |
+| Patched | `e8b35d1688a87f3b2d039de56697263ab6fd21a6` |
+
 See [Applying a patch](../README.md#applying-a-patch) for the steps.
 
 ## Testing so far
 
 Only two players on Flycast with a local server and slow driving near the
-grid. Both the `.dcp` and the xdelta were tested that way from a GDI. It hasn't been tried on a real Dreamcast or over a modem yet. Racing at
-full speed and bigger lobbies are untested too. If you try it, please open an
-issue and tell me how it went.
+grid. The `.dcp` and the xdelta were tested that way from a GDI and the CDI
+with its own xdelta. It hasn't been tried on a real Dreamcast or over a modem
+yet. Racing at full speed and bigger lobbies are untested too. If you try it,
+please open an issue and tell me how it went.
 
 ## Technical details
 

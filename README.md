@@ -5,7 +5,7 @@ your own dump of the game.
 
 | Game | Patch | What it fixes | |
 | --- | --- | --- | --- |
-| *Racing Simulation 2: Monaco Grand Prix Online* | [monaco-delayfix](monaco-gp-online/) | Other cars lagging almost a second behind online | [DCP](https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.dcp), [xdelta](https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.xdelta) |
+| *Racing Simulation 2: Monaco Grand Prix Online* | [monaco-delayfix](monaco-gp-online/) | Other cars lagging almost a second behind online | [DCP](https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.dcp), [xdelta](https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.xdelta), [xdelta for the CDI](https://github.com/pairomaniac/dc-patches/raw/main/monaco-gp-online/monaco-delayfix-cdi.xdelta) |
 
 ## Applying a patch
 
@@ -14,7 +14,7 @@ You need your own dump of the game. This is the right one by its TOSEC name:
 - **Monaco:** `Racing Simulation 2 - Monaco Grand Prix On-Line v1.002 (2001)(Swing! - Ubi Soft)(PAL)[!]`
 
 The patch comes in two forms and both make the same change. Use the `.dcp`
-unless you prefer xdelta.
+unless you prefer xdelta. If your copy is a CDI, go to [With a CDI](#with-a-cdi).
 
 ### With Universal Dreamcast Patcher
 
@@ -28,7 +28,8 @@ runs on Windows, macOS and Linux.
 You get a new patched disc image. Your original isn't changed.
 
 This has been tested with a GDI. The patcher also takes CUE/BIN and CHD but
-those are untested with this patch. CDI images won't work.
+those are untested with this patch. CDI images won't work. See
+[With a CDI](#with-a-cdi) for those.
 
 **Make sure you have the right version of the game.** The patcher can't always
 tell and may patch a different version without an error.
@@ -38,7 +39,7 @@ It still has the old code in it.
 
 ### With xdelta
 
-This needs a GDI dump.
+This needs a GDI dump. A CDI has [its own patch](#with-a-cdi).
 
 1. **Make a copy of the game's folder** and work in the copy.
 2. **Open one of these patchers** in your browser:
@@ -73,3 +74,22 @@ track should have. This shows yours:
 ```
 xdelta3 -d -s track21.bin monaco-delayfix.xdelta patched.bin
 ```
+
+### With a CDI
+
+A CDI is a single file and has an xdelta of its own. For Monaco that is
+`monaco-delayfix-cdi.xdelta`. It only works with the CDI whose SHA-1 is on
+[the patch's page](monaco-gp-online/#the-cdi).
+
+1. **Open one of the browser patchers** listed under [With xdelta](#with-xdelta).
+2. **Pick your `.cdi`** as the original file and the `.xdelta` as the patch.
+3. **Apply the patch and save the result** as a new `.cdi`.
+
+The file is almost 700 MB. If the browser can't handle it, use the command
+line:
+
+```
+xdelta3 -d -s original.cdi monaco-delayfix-cdi.xdelta patched.cdi
+```
+
+The warning about savestates above goes for this too.
