@@ -1,0 +1,7 @@
+# Game files are not in the repository.
+*.gdi
+*.cdi
+*.chd
+*.bin
+*.raw
+*.iso
