@@ -1,6 +1,6 @@
 # Racing Simulation 2: Monaco Grand Prix Online
 
-**monaco-delayfix.xdelta** fixes the lag that makes other cars show up almost
+**monaco-delayfix** fixes the lag that makes other cars show up almost
 a second behind where they really are.
 
 The bug is in the game and not the server. The game shows other cars slightly
@@ -26,19 +26,23 @@ The TOSEC one:
 Racing Simulation 2 - Monaco Grand Prix On-Line v1.002 (2001)(Swing! - Ubi Soft)(PAL)[!]
 ```
 
-Other GDI dumps work too if `track21.bin` is the same file:
+Other GDI dumps work too if `track21.bin` is the same file. The patched one is
+what the xdelta gives:
 
 | | SHA-1 |
 | --- | --- |
 | Original | `1716d5baa19cf7188c827e1848de3af38d49a271` |
 | Patched | `76ab7ed1c3435de62e0ecd28ff6232518966cb2b` |
 
+The `.dcp` rebuilds the disc so its tracks have other checksums. The files on
+it are the same as with the xdelta.
+
 See [Applying a patch](../README.md#applying-a-patch) for the steps.
 
 ## Testing so far
 
 Only two players on Flycast with a local server and slow driving near the
-grid. It hasn't been tried on a real Dreamcast or over a modem yet. Racing at
+grid. Both the `.dcp` and the xdelta were tested that way from a GDI. It hasn't been tried on a real Dreamcast or over a modem yet. Racing at
 full speed and bigger lobbies are untested too. If you try it, please open an
 issue and tell me how it went.
 

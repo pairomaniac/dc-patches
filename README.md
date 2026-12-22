@@ -1,18 +1,44 @@
 # dc-patches
 
-Small fixes for Dreamcast games as xdelta patches. You need your own dump of
-the game.
+Small fixes for Dreamcast games as DCP and xdelta patches. You need
+your own dump of the game.
 
 | Game | Patch | What it fixes | |
 | --- | --- | --- | --- |
-| *Racing Simulation 2: Monaco Grand Prix Online* | [monaco-delayfix](monaco-gp-online/) | Other cars lagging almost a second behind online | [Download](https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.xdelta) |
+| *Racing Simulation 2: Monaco Grand Prix Online* | [monaco-delayfix](monaco-gp-online/) | Other cars lagging almost a second behind online | [DCP](https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.dcp), [xdelta](https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.xdelta) |
 
 ## Applying a patch
 
-You need a GDI dump of the game. CDI and CHD images won't work. This is the
-right one by its TOSEC name:
+You need your own dump of the game. This is the right one by its TOSEC name:
 
 - **Monaco:** `Racing Simulation 2 - Monaco Grand Prix On-Line v1.002 (2001)(Swing! - Ubi Soft)(PAL)[!]`
+
+The patch comes in two forms and both make the same change. Use the `.dcp`
+unless you prefer xdelta.
+
+### With Universal Dreamcast Patcher
+
+[Universal Dreamcast Patcher](https://github.com/DerekPascarella/UniversalDreamcastPatcher/releases/latest)
+runs on Windows, macOS and Linux.
+
+1. **Open the Apply Patch tab.**
+2. **Pick your disc image** as the source and the `.dcp` file as the patch.
+3. **Pick a folder for the result** and click Apply Patch.
+
+You get a new patched disc image. Your original isn't changed.
+
+This has been tested with a GDI. The patcher also takes CUE/BIN and CHD but
+those are untested with this patch. CDI images won't work.
+
+**Make sure you have the right version of the game.** The patcher can't always
+tell and may patch a different version without an error.
+
+If you play on an emulator, don't load a savestate you made before patching.
+It still has the old code in it.
+
+### With xdelta
+
+This needs a GDI dump.
 
 1. **Make a copy of the game's folder** and work in the copy.
 2. **Open one of these patchers** in your browser:
@@ -26,10 +52,10 @@ right one by its TOSEC name:
 5. **Replace the track in your copy.** Delete the old `track21.bin` and give
    the new file that name.
 
-The `.gdi` file stays the same. If you play on an emulator, don't load a
-savestate you made before patching. It still has the old code in it.
+The `.gdi` file stays the same. The warning about savestates above goes for
+this too.
 
-### If it gives a checksum error
+#### If it gives a checksum error
 
 You probably have a different dump. The patch's page lists the SHA-1 your
 track should have. This shows yours:
@@ -40,7 +66,7 @@ track should have. This shows yours:
 | macOS | `shasum track21.bin` |
 | Linux | `sha1sum track21.bin` |
 
-### From the command line
+#### From the command line
 
 [xdelta3](https://github.com/jmacd/xdelta) does the same thing:
 
