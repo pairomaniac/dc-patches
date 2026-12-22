@@ -9,7 +9,7 @@ your own dump of the game.
 
 [monaco-dcp]: https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.dcp
 [monaco-xdelta]: https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.xdelta
-[monaco-cdi]: https://github.com/pairomaniac/dc-patches/raw/main/monaco-gp-online/monaco-delayfix-cdi.xdelta
+[monaco-cdi]: https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix-cdi.xdelta
 
 ## Applying a patch
 
