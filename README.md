@@ -3,9 +3,9 @@
 Small fixes for Dreamcast games as xdelta patches. You need your own dump of
 the game.
 
-| Game | Patch | What it fixes |
-| --- | --- | --- |
-| *Racing Simulation 2: Monaco Grand Prix Online* | [monaco-delayfix](monaco-gp-online/) | Other cars lagging almost a second behind online |
+| Game | Patch | What it fixes | |
+| --- | --- | --- | --- |
+| *Racing Simulation 2: Monaco Grand Prix Online* | [monaco-delayfix](monaco-gp-online/) | Other cars lagging almost a second behind online | [Download](https://github.com/pairomaniac/dc-patches/releases/download/monaco-delayfix-v1/monaco-delayfix.xdelta) |
 
 ## Applying a patch
 
