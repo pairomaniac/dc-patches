@@ -85,12 +85,17 @@ A CDI is a single file and has an xdelta of its own. For Monaco that is
 `monaco-delayfix-cdi.xdelta`. It only works with the CDI whose SHA-1 is on
 [the patch's page](monaco-gp-online/#the-cdi).
 
-1. **Open one of the browser patchers** listed under [With xdelta](#with-xdelta).
+1. **Open one of these patchers** in your browser:
+
+   1. [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/)
+   2. [Romhacking.net patcher](https://www.romhacking.net/patch/)
 2. **Pick your `.cdi`** as the original file and the `.xdelta` as the patch.
 3. **Apply the patch and save the result** as a new `.cdi`.
 
-The file is almost 700 MB. If the browser can't handle it, use the command
-line:
+xDelta Patcher Online won't work here. It has a limit of 512 MiB and the CDI
+is bigger than that.
+
+The command line works too:
 
 ```
 xdelta3 -d -s original.cdi monaco-delayfix-cdi.xdelta patched.cdi
