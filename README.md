@@ -7,17 +7,15 @@ the game.
 | --- | --- | --- |
 | *Racing Simulation 2: Monaco Grand Prix Online* | [monaco-delayfix](monaco-gp-online/) | Other cars lagging almost a second behind online |
 
-The TOSEC names of the dumps these are made for:
-
-- **Monaco Grand Prix Online:** `Racing Simulation 2 - Monaco Grand Prix On-Line v1.002 (2001)(Swing! - Ubi Soft)(PAL)[!]`
-
 ## Applying a patch
 
-You need a GDI dump of the game. CDI and CHD images won't work.
+You need a GDI dump of the game. CDI and CHD images won't work. This is the
+right one by its TOSEC name:
+
+- **Monaco:** `Racing Simulation 2 - Monaco Grand Prix On-Line v1.002 (2001)(Swing! - Ubi Soft)(PAL)[!]`
 
 1. **Make a copy of the game's folder** and work in the copy.
-2. **Open one of these patchers.** They run in your browser so there is
-   nothing to install.
+2. **Open one of these patchers** in your browser:
 
    1. [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/)
    2. [Romhacking.net patcher](https://www.romhacking.net/patch/)
@@ -28,10 +26,8 @@ You need a GDI dump of the game. CDI and CHD images won't work.
 5. **Replace the track in your copy.** Delete the old `track21.bin` and give
    the new file that name.
 
-That's it. The `.gdi` file stays the same.
-
-If you play on an emulator, don't load a savestate you made before patching.
-It still has the old code in it.
+The `.gdi` file stays the same. If you play on an emulator, don't load a
+savestate you made before patching. It still has the old code in it.
 
 ### If it gives a checksum error
 

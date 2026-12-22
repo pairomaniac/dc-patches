@@ -20,7 +20,7 @@ data as before so it should work with the live server.
 
 ## Which dump you need
 
-The TOSEC one is the right one:
+The TOSEC one:
 
 ```
 Racing Simulation 2 - Monaco Grand Prix On-Line v1.002 (2001)(Swing! - Ubi Soft)(PAL)[!]
@@ -33,7 +33,7 @@ Other GDI dumps work too if `track21.bin` is the same file:
 | Original | `1716d5baa19cf7188c827e1848de3af38d49a271` |
 | Patched | `76ab7ed1c3435de62e0ecd28ff6232518966cb2b` |
 
-The steps are in [Applying a patch](../README.md#applying-a-patch).
+See [Applying a patch](../README.md#applying-a-patch) for the steps.
 
 ## Testing so far
 
@@ -44,8 +44,7 @@ issue and tell me how it went.
 
 ## Technical details
 
-The patch changes two bytes of code. The checksums of that disc sector change
-with them.
+The patch changes two bytes of code and the checksums of their disc sector.
 
 | Address | Change |
 | --- | --- |
