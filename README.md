@@ -7,30 +7,47 @@ the game.
 | --- | --- | --- |
 | *Racing Simulation 2: Monaco Grand Prix Online* | [monaco-delayfix](monaco-gp-online/) | Other cars lagging almost a second behind online |
 
+The TOSEC names of the dumps these are made for:
+
+- **Monaco Grand Prix Online:** `Racing Simulation 2 - Monaco Grand Prix On-Line v1.002 (2001)(Swing! - Ubi Soft)(PAL)[!]`
+
 ## Applying a patch
 
-Get [xdelta3](https://github.com/jmacd/xdelta) and a GDI dump of the game.
-CDI and CHD images won't work.
+You need a GDI dump of the game. CDI and CHD images won't work.
 
 1. **Make a copy of the game's folder** and work in the copy.
-2. **Check your dump.** Every patch is made for one track file and its page
-   lists the SHA-1 that file should have. This shows yours:
+2. **Open one of these patchers.** They run in your browser so there is
+   nothing to install.
 
-   | System | Command |
-   | --- | --- |
-   | Windows | `certutil -hashfile track21.bin SHA1` |
-   | macOS | `shasum track21.bin` |
-   | Linux | `sha1sum track21.bin` |
-
-   If it doesn't match you have a different dump and the patch won't work.
-3. **Put the patch in the same folder and apply it:**
-
-   ```
-   xdelta3 -d -s track21.bin monaco-delayfix.xdelta patched.bin
-   ```
-4. **Delete the old `track21.bin`** and rename `patched.bin` to `track21.bin`.
+   1. [xdelta-wasm](https://kotcrab.github.io/xdelta-wasm/)
+   2. [Romhacking.net patcher](https://www.romhacking.net/patch/)
+   3. [xDelta Patcher Online](https://xdeltapatcher.com/)
+3. **Pick the two files.** The original file is the track named on the patch's
+   page. For Monaco that is `track21.bin`. The patch is the `.xdelta` file.
+4. **Apply the patch and save the result.**
+5. **Replace the track in your copy.** Delete the old `track21.bin` and give
+   the new file that name.
 
 That's it. The `.gdi` file stays the same.
 
 If you play on an emulator, don't load a savestate you made before patching.
 It still has the old code in it.
+
+### If it gives a checksum error
+
+You probably have a different dump. The patch's page lists the SHA-1 your
+track should have. This shows yours:
+
+| System | Command |
+| --- | --- |
+| Windows | `certutil -hashfile track21.bin SHA1` |
+| macOS | `shasum track21.bin` |
+| Linux | `sha1sum track21.bin` |
+
+### From the command line
+
+[xdelta3](https://github.com/jmacd/xdelta) does the same thing:
+
+```
+xdelta3 -d -s track21.bin monaco-delayfix.xdelta patched.bin
+```

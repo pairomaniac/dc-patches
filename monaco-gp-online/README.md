@@ -20,7 +20,13 @@ data as before so it should work with the live server.
 
 ## Which dump you need
 
-A GDI with 2352-byte sectors and this `track21.bin`:
+The TOSEC one is the right one:
+
+```
+Racing Simulation 2 - Monaco Grand Prix On-Line v1.002 (2001)(Swing! - Ubi Soft)(PAL)[!]
+```
+
+Other GDI dumps work too if `track21.bin` is the same file:
 
 | | SHA-1 |
 | --- | --- |
